@@ -9,6 +9,24 @@
     ]
   },
   {
+    "domain": "c1--cn-gotcha208.bilivideo.com",
+    "region": "Gotcha-国内",
+    "family": "gotcha",
+    "usage": "live",
+    "usages": [
+      "live"
+    ]
+  },
+  {
+    "domain": "c1--cn-gotcha208b.bilivideo.com",
+    "region": "Gotcha-国内",
+    "family": "gotcha",
+    "usage": "live",
+    "usages": [
+      "live"
+    ]
+  },
+  {
     "domain": "cn-bj-fx-01-01.bilivideo.com",
     "region": "北京",
     "family": "standard-cn",
@@ -861,6 +879,16 @@
   },
   {
     "domain": "cn-gddg-cm-01-18.bilivideo.com",
+    "region": "广东-东莞",
+    "family": "standard-cn",
+    "usage": "shared",
+    "usages": [
+      "live",
+      "video"
+    ]
+  },
+  {
+    "domain": "cn-gddg-cm-01-19.bilivideo.com",
     "region": "广东-东莞",
     "family": "standard-cn",
     "usage": "shared",
@@ -3807,6 +3835,16 @@
     ]
   },
   {
+    "domain": "cn-hncs-fx-01-03.bilivideo.com",
+    "region": "湖南-长沙",
+    "family": "standard-cn",
+    "usage": "shared",
+    "usages": [
+      "live",
+      "video"
+    ]
+  },
+  {
     "domain": "cn-hncs-fx-01-04.bilivideo.com",
     "region": "湖南-长沙",
     "family": "standard-cn",
@@ -3993,6 +4031,16 @@
   },
   {
     "domain": "cn-hnld-ct-01-18.bilivideo.com",
+    "region": "湖南-娄底",
+    "family": "standard-cn",
+    "usage": "shared",
+    "usages": [
+      "live",
+      "video"
+    ]
+  },
+  {
+    "domain": "cn-hnld-ct-01-19.bilivideo.com",
     "region": "湖南-娄底",
     "family": "standard-cn",
     "usage": "shared",
@@ -4323,6 +4371,16 @@
   },
   {
     "domain": "cn-hnly-cu-01-02.bilivideo.com",
+    "region": "河南-洛阳",
+    "family": "standard-cn",
+    "usage": "shared",
+    "usages": [
+      "live",
+      "video"
+    ]
+  },
+  {
+    "domain": "cn-hnly-cu-01-03.bilivideo.com",
     "region": "河南-洛阳",
     "family": "standard-cn",
     "usage": "shared",
@@ -4974,6 +5032,16 @@
     ]
   },
   {
+    "domain": "cn-jsnj-gd-01-03.bilivideo.com",
+    "region": "江苏-南京",
+    "family": "standard-cn",
+    "usage": "shared",
+    "usages": [
+      "live",
+      "video"
+    ]
+  },
+  {
     "domain": "cn-jsnj-gd-01-04.bilivideo.com",
     "region": "江苏-南京",
     "family": "standard-cn",
@@ -5375,6 +5443,16 @@
   },
   {
     "domain": "cn-jsnt-ct-01-46.bilivideo.com",
+    "region": "江苏-南通",
+    "family": "standard-cn",
+    "usage": "shared",
+    "usages": [
+      "live",
+      "video"
+    ]
+  },
+  {
+    "domain": "cn-jsnt-ct-01-47.bilivideo.com",
     "region": "江苏-南通",
     "family": "standard-cn",
     "usage": "shared",
@@ -5828,6 +5906,16 @@
     ]
   },
   {
+    "domain": "cn-jssz-cm-02-09.bilivideo.com",
+    "region": "江苏-苏州",
+    "family": "standard-cn",
+    "usage": "shared",
+    "usages": [
+      "live",
+      "video"
+    ]
+  },
+  {
     "domain": "cn-jssz-cm-02-10.bilivideo.com",
     "region": "江苏-苏州",
     "family": "standard-cn",
@@ -5949,6 +6037,16 @@
   },
   {
     "domain": "cn-jssz-cm-02-27.bilivideo.com",
+    "region": "江苏-苏州",
+    "family": "standard-cn",
+    "usage": "shared",
+    "usages": [
+      "live",
+      "video"
+    ]
+  },
+  {
+    "domain": "cn-jssz-cm-02-28.bilivideo.com",
     "region": "江苏-苏州",
     "family": "standard-cn",
     "usage": "shared",
@@ -6222,6 +6320,16 @@
   },
   {
     "domain": "cn-jstz-cu-01-02.bilivideo.com",
+    "region": "江苏-泰州",
+    "family": "standard-cn",
+    "usage": "shared",
+    "usages": [
+      "live",
+      "video"
+    ]
+  },
+  {
+    "domain": "cn-jstz-cu-01-03.bilivideo.com",
     "region": "江苏-泰州",
     "family": "standard-cn",
     "usage": "shared",
@@ -6552,6 +6660,16 @@
   },
   {
     "domain": "cn-jsyz-ct-03-29.bilivideo.com",
+    "region": "江苏-扬州",
+    "family": "standard-cn",
+    "usage": "shared",
+    "usages": [
+      "live",
+      "video"
+    ]
+  },
+  {
+    "domain": "cn-jsyz-ct-03-30.bilivideo.com",
     "region": "江苏-扬州",
     "family": "standard-cn",
     "usage": "shared",
@@ -7073,6 +7191,16 @@
   },
   {
     "domain": "cn-jxnc-cm-01-30.bilivideo.com",
+    "region": "江西-南昌",
+    "family": "standard-cn",
+    "usage": "shared",
+    "usages": [
+      "live",
+      "video"
+    ]
+  },
+  {
+    "domain": "cn-jxnc-cm-01-31.bilivideo.com",
     "region": "江西-南昌",
     "family": "standard-cn",
     "usage": "shared",
@@ -8392,6 +8520,16 @@
   },
   {
     "domain": "cn-sccd-fx-01-02.bilivideo.com",
+    "region": "四川-成都",
+    "family": "standard-cn",
+    "usage": "shared",
+    "usages": [
+      "live",
+      "video"
+    ]
+  },
+  {
+    "domain": "cn-sccd-fx-01-03.bilivideo.com",
     "region": "四川-成都",
     "family": "standard-cn",
     "usage": "shared",
@@ -9870,6 +10008,16 @@
     ]
   },
   {
+    "domain": "cn-tj-cu-01-12.bilivideo.com",
+    "region": "天津",
+    "family": "standard-cn",
+    "usage": "shared",
+    "usages": [
+      "live",
+      "video"
+    ]
+  },
+  {
     "domain": "cn-tj-cu-01-13.bilivideo.com",
     "region": "天津",
     "family": "standard-cn",
@@ -10729,6 +10877,15 @@
     ]
   },
   {
+    "domain": "d0--cn-gotcha09.bilivideo.com",
+    "region": "Gotcha-国内",
+    "family": "gotcha",
+    "usage": "live",
+    "usages": [
+      "live"
+    ]
+  },
+  {
     "domain": "d0--cn-gotcha209.bilivideo.com",
     "region": "Gotcha-国内",
     "family": "gotcha",
@@ -10747,6 +10904,24 @@
     ]
   },
   {
+    "domain": "d1--cn-gotcha07b.bilivideo.com",
+    "region": "Gotcha-国内",
+    "family": "gotcha",
+    "usage": "live",
+    "usages": [
+      "live"
+    ]
+  },
+  {
+    "domain": "d1--cn-gotcha104b.bilivideo.com",
+    "region": "Gotcha-国内",
+    "family": "gotcha",
+    "usage": "live",
+    "usages": [
+      "live"
+    ]
+  },
+  {
     "domain": "d1--cn-gotcha105.bilivideo.com",
     "region": "Gotcha-国内",
     "family": "gotcha",
@@ -10757,6 +10932,24 @@
   },
   {
     "domain": "d1--cn-gotcha108.bilivideo.com",
+    "region": "Gotcha-国内",
+    "family": "gotcha",
+    "usage": "live",
+    "usages": [
+      "live"
+    ]
+  },
+  {
+    "domain": "d1--cn-gotcha11.bilivideo.com",
+    "region": "Gotcha-国内",
+    "family": "gotcha",
+    "usage": "live",
+    "usages": [
+      "live"
+    ]
+  },
+  {
+    "domain": "d1--cn-gotcha111.bilivideo.com",
     "region": "Gotcha-国内",
     "family": "gotcha",
     "usage": "live",
@@ -10801,6 +10994,33 @@
     ]
   },
   {
+    "domain": "d1--cn-gotcha207.bilivideo.com",
+    "region": "Gotcha-国内",
+    "family": "gotcha",
+    "usage": "live",
+    "usages": [
+      "live"
+    ]
+  },
+  {
+    "domain": "d1--cn-gotcha208.bilivideo.com",
+    "region": "Gotcha-国内",
+    "family": "gotcha",
+    "usage": "live",
+    "usages": [
+      "live"
+    ]
+  },
+  {
+    "domain": "d1--cn-gotcha208b.bilivideo.com",
+    "region": "Gotcha-国内",
+    "family": "gotcha",
+    "usage": "live",
+    "usages": [
+      "live"
+    ]
+  },
+  {
     "domain": "d1--cn-gotcha209-1.bilivideo.com",
     "region": "Gotcha-国内",
     "family": "gotcha",
@@ -10828,8 +11048,44 @@
     ]
   },
   {
+    "domain": "d1--cn-gotcha303.bilivideo.com",
+    "region": "Gotcha-国内",
+    "family": "gotcha",
+    "usage": "live",
+    "usages": [
+      "live"
+    ]
+  },
+  {
+    "domain": "d1--cn-gotcha304.bilivideo.com",
+    "region": "Gotcha-国内",
+    "family": "gotcha",
+    "usage": "live",
+    "usages": [
+      "live"
+    ]
+  },
+  {
+    "domain": "d1--cn-gotcha308.bilivideo.com",
+    "region": "Gotcha-国内",
+    "family": "gotcha",
+    "usage": "live",
+    "usages": [
+      "live"
+    ]
+  },
+  {
     "domain": "d1--cn-gotcha309.bilivideo.com",
     "region": "Gotcha-国内",
+    "family": "gotcha",
+    "usage": "live",
+    "usages": [
+      "live"
+    ]
+  },
+  {
+    "domain": "d1--ov-gotcha104.bilivideo.com",
+    "region": "Gotcha-海外",
     "family": "gotcha",
     "usage": "live",
     "usages": [
@@ -10856,6 +11112,33 @@
   },
   {
     "domain": "d1--ov-gotcha107.bilivideo.com",
+    "region": "Gotcha-海外",
+    "family": "gotcha",
+    "usage": "live",
+    "usages": [
+      "live"
+    ]
+  },
+  {
+    "domain": "d1--ov-gotcha207.bilivideo.com",
+    "region": "Gotcha-海外",
+    "family": "gotcha",
+    "usage": "live",
+    "usages": [
+      "live"
+    ]
+  },
+  {
+    "domain": "d1--ov-gotcha207b.bilivideo.com",
+    "region": "Gotcha-海外",
+    "family": "gotcha",
+    "usage": "live",
+    "usages": [
+      "live"
+    ]
+  },
+  {
+    "domain": "d1--ov-gotcha208.bilivideo.com",
     "region": "Gotcha-海外",
     "family": "gotcha",
     "usage": "live",
@@ -10901,6 +11184,15 @@
   },
   {
     "domain": "d1--tf-gotcha04.bilivideo.com",
+    "region": "Gotcha-TF",
+    "family": "gotcha",
+    "usage": "live",
+    "usages": [
+      "live"
+    ]
+  },
+  {
+    "domain": "d1--tf-gotcha204.bilivideo.com",
     "region": "Gotcha-TF",
     "family": "gotcha",
     "usage": "live",
@@ -11424,8 +11716,8 @@
     ]
   },
   {
-    "domain": "upos-sz-302kodo.bilivideo.com",
-    "region": "UPOS-七牛云",
+    "domain": "upos-sz-estgcos.bilivideo.com",
+    "region": "UPOS-腾讯云",
     "family": "upos",
     "usage": "storage",
     "usages": [
@@ -11434,8 +11726,8 @@
     ]
   },
   {
-    "domain": "upos-sz-estgcos.bilivideo.com",
-    "region": "UPOS-腾讯云",
+    "domain": "upos-sz-estghw.bilivideo.com",
+    "region": "UPOS-华为云",
     "family": "upos",
     "usage": "storage",
     "usages": [
@@ -11455,6 +11747,26 @@
   },
   {
     "domain": "upos-sz-estgoss02.bilivideo.com",
+    "region": "UPOS-其他",
+    "family": "upos",
+    "usage": "storage",
+    "usages": [
+      "video",
+      "storage"
+    ]
+  },
+  {
+    "domain": "upos-sz-mirror08c.bilivideo.com",
+    "region": "UPOS-其他",
+    "family": "upos",
+    "usage": "storage",
+    "usages": [
+      "video",
+      "storage"
+    ]
+  },
+  {
+    "domain": "upos-sz-mirror08h.bilivideo.com",
     "region": "UPOS-其他",
     "family": "upos",
     "usage": "storage",
@@ -11604,6 +11916,16 @@
     ]
   },
   {
+    "domain": "upos-sz-mirrorhw.bilivideo.com",
+    "region": "UPOS-华为云",
+    "family": "upos",
+    "usage": "storage",
+    "usages": [
+      "video",
+      "storage"
+    ]
+  },
+  {
     "domain": "upos-sz-mirrorhwb.bilivideo.com",
     "region": "UPOS-华为云",
     "family": "upos",
@@ -11656,6 +11978,26 @@
   {
     "domain": "upos-sz-static.bilivideo.com",
     "region": "UPOS-其他",
+    "family": "upos",
+    "usage": "storage",
+    "usages": [
+      "video",
+      "storage"
+    ]
+  },
+  {
+    "domain": "upos-sz-staticcos.bilivideo.com",
+    "region": "UPOS-腾讯云",
+    "family": "upos",
+    "usage": "storage",
+    "usages": [
+      "video",
+      "storage"
+    ]
+  },
+  {
+    "domain": "upos-sz-upcdnbda2.bilivideo.com",
+    "region": "UPOS-百度云",
     "family": "upos",
     "usage": "storage",
     "usages": [
