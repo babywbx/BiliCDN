@@ -1,8 +1,8 @@
 # BiliCDN 节点列表
 
-> 共 **1214** 个节点，**51** 个分区
+> 共 **1239** 个节点，**51** 个分区
 
-## 🏙️ 直辖市 (90)
+## 🏙️ 直辖市 (114)
 
 ### 北京
 
@@ -78,10 +78,34 @@
 
 | # | 域名 |
 | --- | --- |
-| 1 | `cn-sh-se-01-01.bilivideo.com` |
-| 2 | `cn-sh-se-01-02.bilivideo.com` |
-| 3 | `cn-sh-se-01-03.bilivideo.com` |
-| 4 | `cn-sh-se-01-04.bilivideo.com` |
+| 1 | `cn-sh-cc-01-01.bilivideo.com` |
+| 2 | `cn-sh-cc-01-02.bilivideo.com` |
+| 3 | `cn-sh-cc-01-03.bilivideo.com` |
+| 4 | `cn-sh-cc-01-04.bilivideo.com` |
+| 5 | `cn-sh-cc-01-06.bilivideo.com` |
+| 6 | `cn-sh-cc-01-08.bilivideo.com` |
+| 7 | `cn-sh-cc-01-09.bilivideo.com` |
+| 8 | `cn-sh-cc-01-10.bilivideo.com` |
+| 9 | `cn-sh-cc-01-11.bilivideo.com` |
+| 10 | `cn-sh-cc-01-12.bilivideo.com` |
+| 11 | `cn-sh-cc-01-13.bilivideo.com` |
+| 12 | `cn-sh-cc-01-15.bilivideo.com` |
+| 13 | `cn-sh-cc-bcache-01.bilivideo.com` |
+| 14 | `cn-sh-cc-bcache-02.bilivideo.com` |
+| 15 | `cn-sh-cc-bcache-03.bilivideo.com` |
+| 16 | `cn-sh-cc-bcache-04.bilivideo.com` |
+| 17 | `cn-sh-cc-bcache-06.bilivideo.com` |
+| 18 | `cn-sh-cc-bcache-08.bilivideo.com` |
+| 19 | `cn-sh-cc-bcache-09.bilivideo.com` |
+| 20 | `cn-sh-cc-bcache-10.bilivideo.com` |
+| 21 | `cn-sh-cc-bcache-11.bilivideo.com` |
+| 22 | `cn-sh-cc-bcache-13.bilivideo.com` |
+| 23 | `cn-sh-cc-live-01.bilivideo.com` |
+| 24 | `cn-sh-cc-live-02.bilivideo.com` |
+| 25 | `cn-sh-se-01-01.bilivideo.com` |
+| 26 | `cn-sh-se-01-02.bilivideo.com` |
+| 27 | `cn-sh-se-01-03.bilivideo.com` |
+| 28 | `cn-sh-se-01-04.bilivideo.com` |
 
 ### 重庆
 
@@ -219,7 +243,7 @@
 | 29 | `cn-nmghhht-cu-v-10.bilivideo.com` |
 | 30 | `cn-nmghhht-cu-v-11.bilivideo.com` |
 
-## ❄️ 东北 (50)
+## ❄️ 东北 (49)
 
 ### 辽宁-大连
 
@@ -262,12 +286,6 @@
 | 20 | `cn-lnsy-cu-v-03.bilivideo.com` |
 | 21 | `cn-lnsy-cu-v-04.bilivideo.com` |
 
-### 吉林-长春
-
-| # | 域名 |
-| --- | --- |
-| 1 | `ec-jlcc-cu-01-02.bilivideo.com` |
-
 ### 黑龙江-哈尔滨
 
 | # | 域名 |
@@ -291,7 +309,7 @@
 | 17 | `cn-hljheb-dx-v-05.bilivideo.com` |
 | 18 | `cn-hljheb-dx-v-06.bilivideo.com` |
 
-## 🌊 华东 (426)
+## 🌊 华东 (425)
 
 ### 江苏-南京
 
@@ -376,39 +394,38 @@
 | 3 | `cn-jsyz-ct-03-06.bilivideo.com` |
 | 4 | `cn-jsyz-ct-03-07.bilivideo.com` |
 | 5 | `cn-jsyz-ct-03-08.bilivideo.com` |
-| 6 | `cn-jsyz-ct-03-10.bilivideo.com` |
-| 7 | `cn-jsyz-ct-03-11.bilivideo.com` |
-| 8 | `cn-jsyz-ct-03-12.bilivideo.com` |
-| 9 | `cn-jsyz-ct-03-13.bilivideo.com` |
-| 10 | `cn-jsyz-ct-03-14.bilivideo.com` |
-| 11 | `cn-jsyz-ct-03-15.bilivideo.com` |
-| 12 | `cn-jsyz-ct-03-16.bilivideo.com` |
-| 13 | `cn-jsyz-ct-03-17.bilivideo.com` |
-| 14 | `cn-jsyz-ct-03-19.bilivideo.com` |
-| 15 | `cn-jsyz-ct-03-20.bilivideo.com` |
-| 16 | `cn-jsyz-ct-03-21.bilivideo.com` |
-| 17 | `cn-jsyz-ct-03-22.bilivideo.com` |
-| 18 | `cn-jsyz-ct-03-23.bilivideo.com` |
-| 19 | `cn-jsyz-ct-03-24.bilivideo.com` |
-| 20 | `cn-jsyz-ct-03-25.bilivideo.com` |
-| 21 | `cn-jsyz-ct-03-26.bilivideo.com` |
-| 22 | `cn-jsyz-ct-03-27.bilivideo.com` |
-| 23 | `cn-jsyz-ct-03-28.bilivideo.com` |
-| 24 | `cn-jsyz-ct-03-29.bilivideo.com` |
-| 25 | `cn-jsyz-ct-03-30.bilivideo.com` |
-| 26 | `cn-jsyz-ct-03-31.bilivideo.com` |
-| 27 | `cn-jsyz-ct-03-32.bilivideo.com` |
-| 28 | `cn-jsyz-ct-03-33.bilivideo.com` |
-| 29 | `cn-jsyz-ct-03-34.bilivideo.com` |
-| 30 | `cn-jsyz-ct-03-36.bilivideo.com` |
-| 31 | `cn-jsyz-ct-03-37.bilivideo.com` |
-| 32 | `cn-jsyz-ct-03-38.bilivideo.com` |
-| 33 | `cn-jsyz-ct-03-40.bilivideo.com` |
-| 34 | `cn-jsyz-ct-03-41.bilivideo.com` |
-| 35 | `cn-jsyz-ct-03-42.bilivideo.com` |
-| 36 | `cn-jsyz-ct-03-43.bilivideo.com` |
-| 37 | `cn-jsyz-ct-03-44.bilivideo.com` |
-| 38 | `cn-jsyz-ct-03-48.bilivideo.com` |
+| 6 | `cn-jsyz-ct-03-11.bilivideo.com` |
+| 7 | `cn-jsyz-ct-03-12.bilivideo.com` |
+| 8 | `cn-jsyz-ct-03-13.bilivideo.com` |
+| 9 | `cn-jsyz-ct-03-14.bilivideo.com` |
+| 10 | `cn-jsyz-ct-03-15.bilivideo.com` |
+| 11 | `cn-jsyz-ct-03-16.bilivideo.com` |
+| 12 | `cn-jsyz-ct-03-17.bilivideo.com` |
+| 13 | `cn-jsyz-ct-03-19.bilivideo.com` |
+| 14 | `cn-jsyz-ct-03-20.bilivideo.com` |
+| 15 | `cn-jsyz-ct-03-21.bilivideo.com` |
+| 16 | `cn-jsyz-ct-03-22.bilivideo.com` |
+| 17 | `cn-jsyz-ct-03-23.bilivideo.com` |
+| 18 | `cn-jsyz-ct-03-24.bilivideo.com` |
+| 19 | `cn-jsyz-ct-03-25.bilivideo.com` |
+| 20 | `cn-jsyz-ct-03-26.bilivideo.com` |
+| 21 | `cn-jsyz-ct-03-27.bilivideo.com` |
+| 22 | `cn-jsyz-ct-03-28.bilivideo.com` |
+| 23 | `cn-jsyz-ct-03-29.bilivideo.com` |
+| 24 | `cn-jsyz-ct-03-30.bilivideo.com` |
+| 25 | `cn-jsyz-ct-03-31.bilivideo.com` |
+| 26 | `cn-jsyz-ct-03-32.bilivideo.com` |
+| 27 | `cn-jsyz-ct-03-33.bilivideo.com` |
+| 28 | `cn-jsyz-ct-03-34.bilivideo.com` |
+| 29 | `cn-jsyz-ct-03-36.bilivideo.com` |
+| 30 | `cn-jsyz-ct-03-37.bilivideo.com` |
+| 31 | `cn-jsyz-ct-03-38.bilivideo.com` |
+| 32 | `cn-jsyz-ct-03-40.bilivideo.com` |
+| 33 | `cn-jsyz-ct-03-41.bilivideo.com` |
+| 34 | `cn-jsyz-ct-03-42.bilivideo.com` |
+| 35 | `cn-jsyz-ct-03-43.bilivideo.com` |
+| 36 | `cn-jsyz-ct-03-44.bilivideo.com` |
+| 37 | `cn-jsyz-ct-03-48.bilivideo.com` |
 
 ### 江苏-泰州
 
@@ -1373,7 +1390,7 @@
 | 6 | `cn-hk-eq-01-13.bilivideo.com` |
 | 7 | `cn-hk-eq-01-14.bilivideo.com` |
 
-## ☁️ UPOS 商业 CDN (31)
+## ☁️ UPOS 商业 CDN (30)
 
 ### UPOS-Akamai
 
@@ -1386,6 +1403,12 @@
 | # | 域名 |
 | --- | --- |
 | 1 | `upos-sz-mirrorcf1ov.bilivideo.com` |
+
+### UPOS-七牛云
+
+| # | 域名 |
+| --- | --- |
+| 1 | `upos-sz-302kodo.bilivideo.com` |
 
 ### UPOS-其他
 
@@ -1404,9 +1427,8 @@
 | # | 域名 |
 | --- | --- |
 | 1 | `upos-sz-estghw.bilivideo.com` |
-| 2 | `upos-sz-mirrorhw.bilivideo.com` |
-| 3 | `upos-sz-mirrorhwb.bilivideo.com` |
-| 4 | `upos-sz-mirrorhwdisp.bilivideo.com` |
+| 2 | `upos-sz-mirrorhwb.bilivideo.com` |
+| 3 | `upos-sz-mirrorhwdisp.bilivideo.com` |
 
 ### UPOS-百度云
 
@@ -1437,11 +1459,10 @@
 | --- | --- |
 | 1 | `upos-sz-mirrorali.bilivideo.com` |
 | 2 | `upos-sz-mirrorali02.bilivideo.com` |
-| 3 | `upos-sz-mirroralib.bilivideo.com` |
-| 4 | `upos-sz-mirroralibstar1.bilivideo.com` |
-| 5 | `upos-sz-mirroraliov.bilivideo.com` |
+| 3 | `upos-sz-mirroralibstar1.bilivideo.com` |
+| 4 | `upos-sz-mirroraliov.bilivideo.com` |
 
-## 🔗 Gotcha 外部 CDN (35)
+## 🔗 Gotcha 外部 CDN (39)
 
 ### Gotcha-TF
 
@@ -1449,6 +1470,7 @@
 | --- | --- |
 | 1 | `d1--tf-gotcha04.bilivideo.com` |
 | 2 | `d1--tf-gotcha204.bilivideo.com` |
+| 3 | `d1--tf-gotcha209.bilivideo.com` |
 
 ### Gotcha-国内
 
@@ -1473,11 +1495,14 @@
 | 17 | `d1--cn-gotcha204b.bilivideo.com` |
 | 18 | `d1--cn-gotcha207.bilivideo.com` |
 | 19 | `d1--cn-gotcha208.bilivideo.com` |
-| 20 | `d1--cn-gotcha208b.bilivideo.com` |
-| 21 | `d1--cn-gotcha209b.bilivideo.com` |
-| 22 | `d1--cn-gotcha303.bilivideo.com` |
-| 23 | `d1--cn-gotcha304.bilivideo.com` |
-| 24 | `d1--p1--cn-gotcha04.bilivideo.com` |
+| 20 | `d1--cn-gotcha209-1.bilivideo.com` |
+| 21 | `d1--cn-gotcha209.bilivideo.com` |
+| 22 | `d1--cn-gotcha209b.bilivideo.com` |
+| 23 | `d1--cn-gotcha303.bilivideo.com` |
+| 24 | `d1--cn-gotcha304.bilivideo.com` |
+| 25 | `d1--cn-gotcha308.bilivideo.com` |
+| 26 | `d1--cn-gotcha309.bilivideo.com` |
+| 27 | `d1--p1--cn-gotcha04.bilivideo.com` |
 
 ### Gotcha-海外
 
